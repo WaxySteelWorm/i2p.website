@@ -1,7 +1,7 @@
 # Centralized Download Configuration
 # Update this single file for new releases - all language pages read from here
 
-current_version: "2.14.1"
+current_version: "2.15.0"
 android_version: "2.13.0"
 
 # GPG Signing Key (idk - for releases 0.9.57+)
@@ -12,48 +12,56 @@ signing_key:
 
 downloads:
   windows:
-    file: "i2pinstall_2.14.1_windows.exe"
+    file: "i2pinstall_2.15.0_windows.exe"
     size: "~27M"
     requirements: "Java required"
-    sha256: "fb2e9875234f4981e36ebfaf5ded71f5ccc59c20180aaf6ca01da6f427db7fd5"
+    sha256: "403a585f9dd3659717ef321a80086b2c755429ebfe5df64b56f17ff800a5739a"
     links:
-      primary: "https://files.i2p.net/2.14.1/i2pinstall_2.14.1_windows.exe"
-      mirror: "https://mirror.stormycloud.org/2.14.1/i2pinstall_2.14.1_windows.exe"
+      primary: "https://files.i2p.net/test/2.15.0/i2pinstall_2.15.0_windows.exe"
+      mirror: "https://mirror.stormycloud.org/test/2.15.0/i2pinstall_2.15.0_windows.exe"
       torrent: "magnet:?xt=urn:btih:missing"
-      i2p: "http://mirror.stormycloud.i2p/2.14.1/i2pinstall_2.14.1_windows.exe"
-      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/2.14.1/i2pinstall_2.14.1_windows.exe"
+      i2p: "http://mirror.stormycloud.i2p/test/2.15.0/i2pinstall_2.15.0_windows.exe"
+      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/test/2.15.0/i2pinstall_2.15.0_windows.exe"
 
   windows_easy_installer:
-    file: "I2P-Windows-Easy-Install-Bundle.exe"
-    size: "~163M"
+    file: "I2P-Easy-Install-Bundle-2.15.0.exe"
+    size: "~82M"
     requirements: "No Java needed - bundles Java runtime"
     beta: true
     coming_soon: true
+    sha256: "26fb219f95f35cdc3722892213149991b500060e28447f41a531625ce52329e8"
     links:
-      primary: "https://files.i2p.net/2.14.0/I2P-Windows-Easy-Install-Bundle.exe"
-      mirror: "https://mirror.stormycloud.org/2.14.0/I2P-Windows-Easy-Install-Bundle.exe"
+      primary: "https://files.i2p.net/test/2.15.0/I2P-Easy-Install-Bundle-2.15.0.exe"
+      mirror: "https://mirror.stormycloud.org/test/2.15.0/I2P-Easy-Install-Bundle-2.15.0.exe"
       torrent: "magnet:?xt=urn:btih:missing"
-      i2p: "http://mirror.stormycloud.i2p/2.14.0/I2P-Windows-Easy-Install-Bundle.exe"
-      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/2.14.0/I2P-Windows-Easy-Install-Bundle.exe"
+      i2p: "http://mirror.stormycloud.i2p/test/2.15.0/I2P-Easy-Install-Bundle-2.15.0.exe"
+      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/test/2.15.0/I2P-Easy-Install-Bundle-2.15.0.exe"
 
   mac_easy_installer:
-    file: "I2P-2.14.0.dmg"
+    file: "I2P-2.15.0.dmg"
     size: "~72M"
     requirements: "Apple Silicon - No Java needed"
     coming_soon: true
+    sha256: "d039b5618bd9f979d1bb2d6ad724a83ef04f40ac002cf6f54c6d0415c7d98347"
+    sig: "https://files.i2p.net/test/2.15.0/I2P-2.15.0.dmg.sig"
+    links:
+      primary: "https://files.i2p.net/test/2.15.0/I2P-2.15.0.dmg"
+      mirror: "https://mirror.stormycloud.org/test/2.15.0/I2P-2.15.0.dmg"
+      i2p: "http://mirror.stormycloud.i2p/test/2.15.0/I2P-2.15.0.dmg"
+      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/test/2.15.0/I2P-2.15.0.dmg"
 
   mac_linux:
-    file: "i2pinstall_2.14.1.jar"
+    file: "i2pinstall_2.15.0.jar"
     size: "~33M"
     requirements: "Java 8 or higher"
-    sha256: "32ff06242894594bf870dc0ee520ccd04d3d9c3ab91f93ec5c81a345972a2294"
-    sig: "https://files.i2p.net/2.14.1/i2pinstall_2.14.1.jar.sig"
+    sha256: "3552d8c446b838bd7d09148db179565b26aac3537cea7c9e8cfefca7b42dade2"
+    sig: "https://files.i2p.net/test/2.15.0/i2pinstall_2.15.0.jar.sig"
     links:
-      primary: "https://files.i2p.net/2.14.1/i2pinstall_2.14.1.jar"
-      mirror: "https://mirror.stormycloud.org/2.14.1/i2pinstall_2.14.1.jar"
+      primary: "https://files.i2p.net/test/2.15.0/i2pinstall_2.15.0.jar"
+      mirror: "https://mirror.stormycloud.org/test/2.15.0/i2pinstall_2.15.0.jar"
       torrent: "magnet:?xt=urn:btih:missing"
-      i2p: "http://mirror.stormycloud.i2p/2.14.1/i2pinstall_2.14.1.jar"
-      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/2.14.1/i2pinstall_2.14.1.jar"
+      i2p: "http://mirror.stormycloud.i2p/test/2.15.0/i2pinstall_2.15.0.jar"
+      tor: "http://hhn4r4qyrmplmfiermza6p3d67a5ra7ecwjeoo5a5ddiogwhyjg675id.onion/test/2.15.0/i2pinstall_2.15.0.jar"
 
   android:
     file: "I2P-2.13.0.apk"
@@ -61,13 +69,13 @@ downloads:
     requirements: "Android 5.0+"
     coming_soon: true
 
-    source:
-    file: "i2psource_2.14.1.tar.bz2"
+  source:
+    file: "i2psource_2.15.0.tar.bz2"
     size: "~38M"
-    sha256: "b9c73f27ca801cf77127dfcd9390356686862684a61a609ac000d652a62c7a71"
-    sig: "https://files.i2p.net/2.14.1/i2psource_2.14.1.tar.bz2.sig"
+    sha256: "703339434a3a66845bc311ae4d13780c87584f193d3f90a4f277e990fd821682"
+    sig: "https://files.i2p.net/test/2.15.0/i2psource_2.15.0.tar.bz2.sig"
     links:
-      primary: "https://files.i2p.net/2.14.1/i2psource_2.14.1.tar.bz2"
+      primary: "https://files.i2p.net/test/2.15.0/i2psource_2.15.0.tar.bz2"
       torrent: "magnet:?xt=urn:btih:missing"
       github: "https://github.com/i2p/i2p.i2p"
 
